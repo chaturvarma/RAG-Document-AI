@@ -1,0 +1,9 @@
+dotenv
+docling-parse
+docling-core
+llama_parse
+semantic_chunkers
+sentence_transformers
+semantic-router
+weaviate
+numpy
